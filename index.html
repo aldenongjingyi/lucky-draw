@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lucky Draw Demo</title>
   <meta name="theme-color" content="#f3f1fc">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script type="module" src="draw.js"></script>
 </head>
 <body>
@@ -24,13 +24,7 @@
 
     <section id="result" class="result" hidden>
       <h1 id="voucher-title" tabindex="-1">You won a voucher</h1>
-      <div class="ticket">
-        <div class="ticket-face">
-          <span>Sample voucher</span>
-          <strong>RM 10</strong>
-        </div>
-        <div class="ticket-stub" aria-hidden="true">✦</div>
-      </div>
+      <img class="ticket" src="sample-voucher.jpg" width="1240" height="496" alt="Sample voucher worth RM 10">
       <form id="claim" autocomplete="off">
         <label for="phone">Mobile number</label>
         <p class="hint" id="sample">Use the demo number <strong>10 000 0000</strong> after +60.</p>
